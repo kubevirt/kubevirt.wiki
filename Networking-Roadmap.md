@@ -1,7 +1,14 @@
 # Goals
 
-1. Be compatible with how Kubernetes does networking
-2. Provide advanced networking which is closer to how traditional virtualization management systems do it
+1. Allow us to seamlessly tie in with _all_ Kubernetes networking which is intended for usual container workloads, regardless if it's a node level feature (Istio et al) or cluster level (Ingress, Service, NetworkPolicy)
+
+2. Allow us to provide additional network interfaces to the cluster network via mechanisms like multus, or provide network interfaces to non-cluster networks
+
+## Requirements
+
+1. **Be compatible with how Kubernetes does networking** in order to be able to leverage all tooling around networkin in the Kubernetes landscape without tension and conflicts
+2. **Provide advanced networking bypassing Kubernetes networking model** in order to get into a situation which is closer to how traditional virtualization management work
+
 
 # Foundation
 
@@ -15,7 +22,7 @@ Obviously the connection methods depend on backends.
 
 # Approaches
 
-## 1. Compatibility (100%)
+## 1. Kubernetes Compatible (100%)
 
 The technical requirement to be 100% compatible with Kubernetes assumption about networking is, to let the VM (from a networking perspective) behave like a process. Thus all traffic is going in and out of TCP or UDP sockets.
 The approach especially needs to avoid to rely on any specific Kernel configurations (like iptables, ebtables, tc, …) in order to not conflict with other Kubernetes networking tools like Istio or multus.
@@ -24,7 +31,7 @@ The currently in focus approach is to use SLRIP networking. But due to it's shor
 
 Research for alternatives is going on.
 
-## 1. Compatibility (less than 100%)
+## 1. Kubernetes Compatible (less than 100%)
 
 As 1., just with a relaxed constraint on Kernel configuration.
 Thus in this approach we would allow certain Kernel configurations which give us more freedom to find a solution, but do bear the risk of conflicting with other networking tools (Istio, …).
