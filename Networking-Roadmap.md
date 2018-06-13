@@ -2,11 +2,24 @@
 
 1. Allow us to seamlessly tie in with _all_ Kubernetes networking which is intended for usual container workloads, regardless if it's a node level feature (Istio et al) or cluster level (Ingress, Service, NetworkPolicy)
 
-2. Allow us to provide additional network interfaces to the cluster network via mechanisms like multus, or provide network interfaces to non-cluster networks
+2. Allow us to provide additional network interfaces to the cluster network (via mechanisms like multus) or to non-cluster networks (via i.e. device plugins)
+
+3. Allow 1. and 2. to be used in parallel
+
+## Use-cases
+
+1. Compatible
+   1. Allow usage of Istio
+   2. Allow usage of multus
+2. Advanced
+   1. Allow to provide L2 connectivity to the VM
+3. Both
+   1. Allow usage of Istio for the cluster network in addition to L2 connectivity for the VM
 
 ## Requirements
 
 1. **Be compatible with how Kubernetes does networking** in order to be able to leverage all tooling around networkin in the Kubernetes landscape without tension and conflicts
+
 2. **Provide advanced networking bypassing Kubernetes networking model** in order to get into a situation which is closer to how traditional virtualization management work
 
 
