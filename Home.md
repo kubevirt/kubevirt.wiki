@@ -7,3 +7,7 @@ Everything of a roadmap does not directly have to tie to one specific release.
 - [[Virtualization Roadmap|Virtualization-Roadmap]]
 - [[Network Roadmap|Network-Roadmap]]
 - [[Storage Roadmap|Storage-Roadmap]] (TBD)
+
+# Release Planning
+
+- [[v1 Planning|release/v1]]
