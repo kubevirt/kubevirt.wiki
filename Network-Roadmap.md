@@ -63,3 +63,17 @@ Multus implements support for the de-facto standard Network CRD.
 A network backend can be written which can consume multus (or Network CRDs in general, not yet clear how exactly).
 
 Multus provided interfaces can be connected to the VM interfaces using the VM API.
+
+# Unsorted Features
+
+| Topic | Link |
+|---|:--|
+| Host Network Configuration (needs rename) | https://docs.google.com/document/d/1IrAKDph9qEX7kcx04uUQy6MYHn6vratOi_UfGNIjTfI/edit# |
+| Multiple Networks | https://docs.google.com/document/d/10rXr91aqn8MvVcLgHw33WX8BaQwHPZERp25PHxoZGgw/edit |
+| L2 Networks | https://docs.google.com/document/d/10rXr91aqn8MvVcLgHw33WX8BaQwHPZERp25PHxoZGgw/edit |
+| Network CRD / Multus | https://docs.google.com/document/d/1_RyGsMJreH9YgSs0eTcYC9e6wz93lYpIYP9k5KinoTM/edit# |
+| Report IP Address (see guest agent) | TBD |
+| Network Interface Configuration (Type, etc.) | TBD |
+| MAC Address Pools | TBD |
+| Predictable vNIC Order (see stable pci addresses) | TBD |
+| Istio integration | https://docs.google.com/document/d/1QzuSXPQJDTLwK_pM7QW0pWfjvOiCD2mWDsTrkOYs1OI/edit |
