@@ -17,4 +17,4 @@
 | Secrets and ConfigMap integration | https://docs.google.com/document/d/1TcxytalN8CLVnoP7IHh2mFx-xL197w7_obNLUe_z9c0/edit |
 | Guest Agent Installation | https://docs.google.com/document/d/1io69X-LCgy5hKC9sEV49LK6_43aF7lDUnMWzj41MfrE/edit |
 | Hot-Plug | https://docs.google.com/document/d/1KHMorOWg6Eka1-Vzgv5VsZKnCBz6gFHpi8dkAVlxyps/edit |
-| Watchdog | https://docs.google.com/document/d/1cIM3P8NtwePKCLbImGjnADKfOYRyhLEf9HE_skyrhd8/edit |
+| ~Watchdog~ | ~https://docs.google.com/document/d/1cIM3P8NtwePKCLbImGjnADKfOYRyhLEf9HE_skyrhd8/edit~ |
