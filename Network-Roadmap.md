@@ -68,9 +68,9 @@ Multus provided interfaces can be connected to the VM interfaces using the VM AP
 
 | Topic | Issue/Design |
 |---|:--|
-| Host Network Configuration (needs rename) | https://github.com/kubevirt/kubevirt/issues/1329 |
-| Multiple Networks | https://docs.google.com/document/d/10rXr91aqn8MvVcLgHw33WX8BaQwHPZERp25PHxoZGgw/edit |
-| L2 Networks | https://docs.google.com/document/d/10rXr91aqn8MvVcLgHw33WX8BaQwHPZERp25PHxoZGgw/edit |
+| Provide L2 Network bridging (was Host Network Configuration) | https://github.com/kubevirt/kubevirt/issues/1329 |
+| Multiple Networks | ~https://github.com/kubevirt/kubevirt/issues/1067~ |
+| Enable L2 Networks | ~https://github.com/kubevirt/kubevirt/issues/1067~ |
 | Network CRD / Multus | https://docs.google.com/document/d/1_RyGsMJreH9YgSs0eTcYC9e6wz93lYpIYP9k5KinoTM/edit# |
 | Report IP Address (see guest agent) | TBD |
 | Network Interface Configuration (Type, etc.) | TBD |
