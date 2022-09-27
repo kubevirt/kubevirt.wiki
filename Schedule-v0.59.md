@@ -17,7 +17,6 @@
 | December   |                     |                                                           |                                      |
 | 2022-12-06 | Tag v1.26.0         | On main and release-0.59: Update provider to v1.26.0      | **Tag v0.59.0-rc.2 on release-0.59** |
 | 2022-12-13 |                     |                                                           | Tag v0.59.0 on release-0.59          |
-| 2022-12-13 |                     | Remove 1.23 provider                                      |                                      |
 
 References
 * Kubernetes release: https://www.kubernetes.dev/resources/release/
