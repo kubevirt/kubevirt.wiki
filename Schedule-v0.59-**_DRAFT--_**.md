@@ -1,6 +1,4 @@
-# **_DRAFT -_** Schedule v0.59
-
-* Kubernetes release: https://www.kubernetes.dev/resources/release/
+## Timeline
 
 When        | Kubernetes v1.26        | KubeVirt v0.59                      
 ------------|-------------------------|-------------------------------------
@@ -13,3 +11,6 @@ When        | Kubernetes v1.26        | KubeVirt v0.59
 2022-11-29  | Tag 1.26.0-rc.1         | Tag v0.59.0-rc.1 on release-0.59
 2022-12-06  | Tag v1.26.0             | **Tag v0.59.0-rc.2 on release-0.59**
 2022-12-13  |                         | Tag v0.59.0 on release-0.59
+
+References
+* Kubernetes release: https://www.kubernetes.dev/resources/release/
