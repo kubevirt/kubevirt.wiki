@@ -1,5 +1,7 @@
 ## Timeline **_DRAFT_**
 
+> Important: Order of execution is from left to right (Kubernetes, then KubeVirt CI [kubevirtci, prow, …], then KubeVirt)
+
 | When       | Kubernetes v1.26    | KubeVirt CI v0.59                                         | KubeVirt v0.59                       |
 |------------|---------------------|-----------------------------------------------------------|--------------------------------------|
 | September  |                     |                                                           |                                      |
