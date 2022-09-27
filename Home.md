@@ -14,4 +14,5 @@ Everything of a roadmap does not directly have to tie to one specific release.
 
 # Release Planning
 
-- [[v1 Planning|release/v1]]
+- [[Release Schedule v0.59|release/v0.59/schedule]]
+- [[v1 Planning|release/v1.0]]
