@@ -1,10 +1,8 @@
-## Roadmap
+## Milestone
 
 https://github.com/kubevirt/kubevirt/milestone/30
 
-## Timeline (DRAFT)
-
-> Important: Order of execution is from left to right (Kubernetes, then KubeVirt CI [kubevirtci, prow, …], then KubeVirt)
+## Timeline
 
 | When          | Kubernetes v1.26    | KubeVirt CI v0.59                                 | KubeVirt v0.59                   |
 |---------------|---------------------|---------------------------------------------------|----------------------------------|
@@ -14,10 +12,11 @@ https://github.com/kubevirt/kubevirt/milestone/30
 | 2022-10-25    | Tag 1.26.0-alpha.2  | Start bootstrapping the 1.26 provider             |                                  |
 | **November**  |                     | Add on-demand pre-submit 1.26.0 to main           |                                  |
 | **December**  |                     |                                                   |                                  |
-| 2022-12-06    | Tag v1.26.0         | main and release-0.59: Update provider to v1.26.0 | Branch release-0.59 of main      |
-| 2022-12-18    |                     |                                                   | Tag v0.59.0-rc.0 on release-0.59 |
+| 2022-12-06    | Tag v1.26.0         | main and release-0.59: Update provider to v1.26.0 |                                  |
 | **January**   |                     |                                                   |                                  |
-| 2023-01-10    |                     |                                                   | Tag v0.59.0 on release-0.59      |
+| 2023-01-10    |                     |                                                   | Branch release-0.59 of main      |
+| 2023-01-10    |                     |                                                   | Tag v0.59.0-rc.0 on release-0.59 |
+| 2023-01-17    |                     |                                                   | Tag v0.59.0 on release-0.59      |
 
 References
 * Kubernetes release: https://www.kubernetes.dev/resources/release/
