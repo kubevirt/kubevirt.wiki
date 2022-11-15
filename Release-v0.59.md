@@ -8,20 +8,20 @@ This release will be targeted at Kubernetes 1.26: https://github.com/kubernetes/
 
 ## Timeline
 
-| When          | Kubernetes          | KubeVirt CI                    | KubeVirt                         | Milestone      |
-|---------------|---------------------|--------------------------------|----------------------------------|----------------|
-| **September** |                     |                                |                                  |                |
-| 2022-09-20    | Tag 1.26.0-alpha.1  |                                |                                  |                |
-| **October**   |                     |                                |                                  |                |
-| 2022-10-25    | Tag 1.26.0-alpha.2  | Start the 1.26 provider        |                                  |                |
-| **November**  |                     | main: Add on-demand pre-submit |                                  |                |
-| 2022-11-01    |                     |                                | Tag v0.59.0-beta.0 on main       |                |
-| **December**  |                     |                                |                                  |                |
-| 2022-12-06    | Tag v1.26.0         | main: Mandatory pre-submit     |                                  |                |
-| **January**   |                     |                                |                                  |                |
-| 2023-01-10    |                     |                                | Branch release-0.59 of main      | Feature Freeze |
-| 2023-01-10    |                     |                                | Tag v0.59.0-rc.0 on release-0.59 | RC 0           |
-| 2023-01-17    |                     |                                | Tag v0.59.0 on release-0.59      | GA             |
+| When          | Milestone      | KubeVirt                         | KubeVirt CI                    | Kubernetes         |
+|---------------|----------------|----------------------------------|--------------------------------|--------------------|
+| **September** |                |                                  |                                |                    |
+| 2022-09-20    |                |                                  |                                | Tag 1.26.0-alpha.1 |
+| **October**   |                |                                  |                                |                    |
+| 2022-10-25    |                |                                  | Start the 1.26 provider        | Tag 1.26.0-alpha.2 |
+| **November**  |                |                                  | main: Add on-demand pre-submit |                    |
+| 2022-11-01    | Beta           | Tag v0.59.0-beta.0 on main       |                                |                    |
+| **December**  |                |                                  |                                |                    |
+| 2022-12-06    |                |                                  | main: Mandatory pre-submit     | Tag v1.26.0        |
+| **January**   |                |                                  |                                |                    |
+| 2023-01-10    | Feature Freeze | Branch release-0.59 of main      |                                |                    |
+| 2023-01-10    | RC 0           | Tag v0.59.0-rc.0 on release-0.59 |                                |                    |
+| 2023-01-17    | GA             | Tag v0.59.0 on release-0.59      |                                |                    |
 
 References
 * Kubernetes release: https://www.kubernetes.dev/resources/release/
