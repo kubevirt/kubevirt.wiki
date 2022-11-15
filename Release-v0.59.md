@@ -21,7 +21,8 @@ This release will be targeted at Kubernetes 1.26: https://github.com/kubernetes/
 | **January**   |                |                                  |                                |                    |
 | 2023-01-10    | Feature Freeze | Branch release-0.59 of main      |                                |                    |
 | 2023-01-10    | RC 0           | Tag v0.59.0-rc.0 on release-0.59 |                                |                    |
-| 2023-01-17    | GA             | Tag v0.59.0 on release-0.59      |                                |                    |
+| 2023-01-17    | RC 1           | Tag v0.59.0-rc.1 on release-0.59 |                                |                    |
+| 2023-01-24    | GA             | Tag v0.59.0 on release-0.59      |                                |                    |
 
 References
 * Kubernetes release: https://www.kubernetes.dev/resources/release/
