@@ -4,7 +4,7 @@ https://github.com/kubevirt/kubevirt/milestone/30
 
 ## Kubernetes
 
-This release will be targeted at Kubernetes 1.26: https://github.com/kubernetes/sig-release/blob/master/releases/release-1.26/README.md
+This release will be targeted at [Kubernetes 1.26](https://github.com/kubernetes/sig-release/blob/master/releases/release-1.26/README.md)
 
 ## Timeline
 
@@ -19,10 +19,10 @@ This release will be targeted at Kubernetes 1.26: https://github.com/kubernetes/
 | **December**  |                |                                  |                                |                    |
 | 2022-12-06    |                |                                  | main: Mandatory pre-submit     | Tag v1.26.0        |
 | **January**   |                |                                  |                                |                    |
-| 2023-01-10    | Feature Freeze | Branch release-0.59 of main      |                                |                    |
-| 2023-01-10    | RC 0           | Tag v0.59.0-rc.0 on release-0.59 |                                |                    |
-| 2023-01-17    | RC 1           | Tag v0.59.0-rc.1 on release-0.59 |                                |                    |
-| 2023-01-24    | GA             | Tag v0.59.0 on release-0.59      |                                |                    |
+| 2023-02-07    | Feature Freeze | Branch release-0.59 of main      |                                |                    |
+| 2023-02-13    | RC 0           | Tag v0.59.0-rc.0 on release-0.59 |                                |                    |
+| 2023-02-20    | RC 1           | Tag v0.59.0-rc.1 on release-0.59 |                                |                    |
+| 2023-02-27    | GA             | Tag v0.59.0 on release-0.59      |                                |                    |
 
 References
 * Kubernetes release: https://www.kubernetes.dev/resources/release/
