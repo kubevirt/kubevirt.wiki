@@ -6,7 +6,7 @@ https://github.com/kubevirt/kubevirt/milestone/31
 
 This release will be targeted at [Kubernetes 1.27](https://github.com/kubernetes/sig-release/tree/master/releases/release-1.27)
 
-## Timeline - NEEDS UPDATE
+## Timeline - DRAFT
 
 | When          | Milestone      | KubeVirt                         | KubeVirt CI                    | Kubernetes         |
 |---------------|----------------|----------------------------------|--------------------------------|--------------------|
