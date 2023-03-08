@@ -2,7 +2,12 @@
 
 https://github.com/kubevirt/kubevirt/milestone/31
 
-## Kubernetes
+## Target
+### CentOS 9
+
+We stick to CentOS 9
+
+### Kubernetes 1.27
 
 This release will be targeted at [Kubernetes 1.27](https://github.com/kubernetes/sig-release/tree/master/releases/release-1.27)
 
